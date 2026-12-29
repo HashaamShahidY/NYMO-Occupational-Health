@@ -126,7 +126,7 @@ export const WORKFLOW: { t: string; p: string; who: string; consent?: true; team
    hospitals and building sites". Avoid hard hats as decoration, injured workers, held backs and stopwatches.
    Files: public/images, credits: public/images/CREDITS.md. A photo that is not there is left out. */
 const PH = {
-  platform: ["clinical-team-tablet", "Two clinicians read a tablet together in a clinic corridor"],
+  platform: ["clinical-team-tablet", "Two clinicians look at a tablet together"],
   cases: ["case-review", "Two doctors talk through a case with a tablet in a consulting room"],
   referral: ["manager-and-employee", "Two colleagues talk across a desk in a bright, quiet office"],
   starter: ["new-starter", "A new starter smiles at a standing desk in a large open office"],
@@ -135,12 +135,12 @@ const PH = {
   portal: ["manager-at-laptop", "A manager in glasses smiles at a laptop in the office"],
   contract: ["contract-conversation", "Two people talk through a contract over coffee in an office lounge"],
   report: ["client-review-meeting", "Three people discuss a client review around a white meeting table"],
-  workforce: ["hospital-corridor", "Two hospital colleagues share a joke in a corridor"],
+  workforce: ["hospital-corridor", "Two people share a joke in a hospital corridor"],
   notes: ["writing-the-report", "Hands type a report on a laptop beside a stethoscope"],
   independent: ["independent-clinician", "A person smiles as they work on a laptop at a tidy desk"],
-  inhouse: ["in-house-team", "A team in high-visibility vests, one a wheelchair user, listen to a colleague in a warehouse"],
-  sites: ["building-site-team", "Two workers on a building site read a plan together"],
-  corporate: ["corporate-team", "Colleagues laugh together around a table with laptops"],
+  inhouse: ["in-house-team", "A team in high-visibility vests and safety glasses listen to a colleague in a warehouse"],
+  sites: ["building-site-team", "Two workers in hard hats and high-visibility vests look over a clipboard on site"],
+  corporate: ["corporate-team", "Colleagues gather around a laptop in a bright office"],
 } satisfies Record<string, PhotoRef>;
 
 export const HERO_PHOTO: PhotoRef = ["hero-warehouse", "A warehouse worker in a high-visibility vest shares a smile with a colleague holding a clipboard"];

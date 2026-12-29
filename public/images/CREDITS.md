@@ -2,7 +2,7 @@
 
 Real photographs from [Unsplash](https://unsplash.com), used under the [Unsplash licence](https://unsplash.com/license)
 (free for commercial use, no permission needed). The two by the Centre for Ageing Better are also in the public domain.
-Cropped to the shape needed; none is used on another NYMO site.
+Cropped to the shape needed; none is used on another NYMO site. In `in-house-team` a company name printed on the vests was removed.
 
 | File | Photographer | Link |
 |---|---|---|
