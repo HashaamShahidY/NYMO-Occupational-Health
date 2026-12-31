@@ -117,5 +117,6 @@ in one place for every site.
 - An employer's screen never shows a diagnosis, notes or test results.
 - Overdue always has words and an icon. Amber is for recall dates and small highlights only.
 - Screens use made-up employees and companies, and say so. No medical images, stopwatches or time clocks.
-- The demo form says it is for occupational health providers only, and where a referred employee should go.
+- The demo form has no highlighted note (NYMO, 31 December 2026). Where a referred employee should go is in the footer
+  notice and the privacy policy.
 - "Works with" shows each company’s own logo. "Laboratory connections" is not a company, so it has none.
